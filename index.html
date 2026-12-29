@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#b52f3b">
+  <meta name="description" content="Cardápio digital e pedidos do Kanto da Pizza.">
+  <title>Kanto da Pizza | Cardápio Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <section id="login-screen" class="login-screen">
+      <div class="login-panel">
+        <img class="login-logo" src="kanto-da-pizza-logo.svg" alt="Kanto da Pizza">
+        <p class="eyebrow">PIZZARIA • CARDÁPIO DIGITAL</p>
+        <h1>Kanto da Pizza</h1>
+        <p class="login-description">Entre com seu nome para escolher uma mesa e fazer seu pedido.</p>
+        <form id="login-form" autocomplete="on">
+          <div class="field">
+            <label for="login-name">Como podemos te chamar?</label>
+            <input id="login-name" name="name" autocomplete="name" maxlength="40" placeholder="Digite seu nome" required>
+          </div>
+          <button class="btn btn-primary full" id="login-btn" type="submit">Entrar</button>
+        </form>
+        <p class="tiny muted">Funcionários entram usando o nome configurado no servidor.</p>
+      </div>
+      <div class="login-aside">
+        <span class="aside-label">FEITO PARA RECEBER BEM</span>
+        <h2>Seu momento.<br>Seu sabor.<br>Sua mesa.</h2>
+        <p>Escolha entre rodízio e à la carte. A gente cuida do resto.</p>
+        <div class="aside-stripe"><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section id="workspace" class="workspace hidden">
+      <aside class="sidebar">
+        <div class="sidebar-brand">
+          <img class="brand-logo" src="kanto-da-pizza-logo.svg" alt="">
+          <span>KANTO DA PIZZA</span>
+        </div>
+        <div class="sidebar-caption" id="sidebar-caption">MENU</div>
+        <nav id="side-nav" aria-label="Navegação principal"></nav>
+        <div class="sidebar-bottom">
+          <span class="user-dot"></span>
+          <div class="user-summary">
+            <strong id="current-user">—</strong>
+            <small id="current-role">—</small>
+          </div>
+          <button class="icon-button" id="logout-btn" title="Sair" aria-label="Sair">↗</button>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="topbar-title">
+            <p class="eyebrow" id="top-eyebrow">BEM-VINDO</p>
+            <h1 id="page-title">Nosso cardápio</h1>
+          </div>
+          <div class="top-actions">
+            <span class="table-indicator hidden" id="table-indicator"></span>
+            <span class="open-label"><span class="live-dot"></span> Atendimento</span>
+            <button class="cart-button hidden" id="cart-open" type="button">Meu pedido <b id="cart-count">0</b></button>
+          </div>
+        </header>
+        <div id="content" class="content"></div>
+      </main>
+    </section>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="notify-stack" class="notify-stack" aria-live="polite"></div>
+
+  <div id="cart-drawer" class="drawer hidden" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow">SEU PEDIDO</p>
+        <h2 id="cart-title">Meu pedido</h2>
+      </div>
+      <button class="icon-button" id="cart-close" type="button" aria-label="Fechar sacola">×</button>
+    </div>
+    <div id="cart-lines" class="cart-lines"></div>
+    <div class="drawer-footer">
+      <div class="total-line" id="cart-total-row"><span>Total</span><strong id="cart-total">R$ 0,00</strong></div>
+      <p class="tiny muted" id="cart-note">Pagamento presencial. Pague com o caixa.</p>
+      <button class="btn btn-primary full" id="send-order" type="button">Enviar pedido</button>
+    </div>
+  </div>
+
+  <script src="app-api.js" defer></script>
+</body>
+</html>

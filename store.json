@@ -1,0 +1,587 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "pedro",
+      "role": "cliente",
+      "created_at": "2026-12-28T23:43:02.500Z",
+      "last_seen": 1798502573795,
+      "active_table_session_id": null
+    },
+    {
+      "id": 2,
+      "name": "pedro",
+      "role": "cliente",
+      "created_at": "2026-12-29T00:26:39.700Z",
+      "last_seen": 1798503999718
+    },
+    {
+      "id": 3,
+      "name": "admin",
+      "role": "admin",
+      "created_at": "2026-12-29T00:26:50.727Z",
+      "last_seen": 1798504040742
+    },
+    {
+      "id": 4,
+      "name": "pedro",
+      "role": "cliente",
+      "created_at": "2026-12-29T00:27:32.638Z",
+      "last_seen": 1798504113069,
+      "active_table_session_id": null
+    },
+    {
+      "id": 5,
+      "name": "admin",
+      "role": "admin",
+      "created_at": "2026-12-29T00:28:55.607Z",
+      "last_seen": 1798504165625
+    },
+    {
+      "id": 6,
+      "name": "garcom",
+      "role": "garcom",
+      "created_at": "2026-12-29T00:29:54.936Z",
+      "last_seen": 1798504194943
+    },
+    {
+      "id": 7,
+      "name": "pedro",
+      "role": "cliente",
+      "created_at": "2026-12-29T00:30:03.598Z",
+      "last_seen": 1798504203608
+    },
+    {
+      "id": 8,
+      "name": "pedro",
+      "role": "cliente",
+      "created_at": "2026-12-29T00:30:09.230Z",
+      "last_seen": 1798504223173
+    },
+    {
+      "id": 9,
+      "name": "admin",
+      "role": "admin",
+      "created_at": "2026-12-29T00:30:37.262Z",
+      "last_seen": 1798504747273
+    },
+    {
+      "id": 10,
+      "name": "Pedro",
+      "role": "cliente",
+      "created_at": "2026-12-29T00:36:40.951Z",
+      "last_seen": 1798504735725,
+      "active_table_session_id": null
+    },
+    {
+      "id": 11,
+      "name": "Pedro",
+      "role": "cliente",
+      "created_at": "2026-12-29T00:39:10.778Z",
+      "last_seen": 1798505224437,
+      "active_table_session_id": null
+    },
+    {
+      "id": 12,
+      "name": "garcom",
+      "role": "garcom",
+      "created_at": "2026-12-29T00:39:30.838Z",
+      "last_seen": 1798504830846
+    },
+    {
+      "id": 13,
+      "name": "admin",
+      "role": "admin",
+      "created_at": "2026-12-29T00:40:34.668Z",
+      "last_seen": 1798523375230
+    },
+    {
+      "id": 14,
+      "name": "Garcom",
+      "role": "garcom",
+      "created_at": "2026-12-29T00:47:23.462Z",
+      "last_seen": 1798505313382
+    },
+    {
+      "id": 15,
+      "name": "Estela",
+      "role": "cliente",
+      "created_at": "2026-12-29T00:47:36.440Z",
+      "last_seen": 1798505376477,
+      "active_table_session_id": 5
+    },
+    {
+      "id": 16,
+      "name": "Pedro",
+      "role": "cliente",
+      "created_at": "2026-12-29T00:48:55.074Z",
+      "last_seen": 1798505395116,
+      "active_table_session_id": 5
+    },
+    {
+      "id": 17,
+      "name": "cliente",
+      "role": "cliente",
+      "created_at": "2026-12-29T05:49:46.459Z",
+      "last_seen": 1798523386467
+    },
+    {
+      "id": 18,
+      "name": "adm",
+      "role": "cliente",
+      "created_at": "2026-12-29T05:49:50.650Z",
+      "last_seen": 1798523390662
+    },
+    {
+      "id": 19,
+      "name": "pedro",
+      "role": "cliente",
+      "created_at": "2026-12-29T05:49:55.596Z",
+      "last_seen": 1798523395605,
+      "active_table_session_id": null
+    },
+    {
+      "id": 20,
+      "name": "admin",
+      "role": "admin",
+      "created_at": "2026-12-29T05:50:00.026Z",
+      "last_seen": 1798523400035
+    },
+    {
+      "id": 21,
+      "name": "pedro",
+      "role": "cliente",
+      "created_at": "2026-12-29T05:50:06.642Z",
+      "last_seen": 1798523467067,
+      "active_table_session_id": null
+    },
+    {
+      "id": 22,
+      "name": "admin",
+      "role": "admin",
+      "created_at": "2026-12-29T05:50:18.429Z",
+      "last_seen": 1798523418437
+    },
+    {
+      "id": 23,
+      "name": "garcom",
+      "role": "garcom",
+      "created_at": "2026-12-29T05:50:42.128Z",
+      "last_seen": 1798523593070
+    },
+    {
+      "id": 24,
+      "name": "pablo",
+      "role": "cliente",
+      "created_at": "2026-12-29T05:51:26.321Z",
+      "last_seen": 1798523819082,
+      "active_table_session_id": 8
+    },
+    {
+      "id": 25,
+      "name": "admin",
+      "role": "admin",
+      "created_at": "2026-12-29T05:53:11.133Z",
+      "last_seen": 1798523591142
+    }
+  ],
+  "categories": [
+    {
+      "id": 3,
+      "name": "pizzas",
+      "service_type": "rodizio"
+    },
+    {
+      "id": 4,
+      "name": "pizzas a la carte",
+      "service_type": "alacarte"
+    },
+    {
+      "id": 5,
+      "name": "À la carte",
+      "service_type": "alacarte"
+    },
+    {
+      "id": 6,
+      "name": "Sabores do rodízio",
+      "service_type": "rodizio"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "frango catupiry",
+      "description": "frango",
+      "price": 0,
+      "category_id": 3,
+      "category_ids": [
+        3
+      ],
+      "service_type": "rodizio",
+      "emoji": "🍕",
+      "tone": "red",
+      "image_url": null,
+      "active": 1
+    },
+    {
+      "id": 2,
+      "name": "calabresa",
+      "description": "Preparado na casa.",
+      "price": 0,
+      "category_id": 3,
+      "category_ids": [
+        3
+      ],
+      "service_type": "rodizio",
+      "emoji": "🍕",
+      "tone": "red",
+      "image_url": null,
+      "active": 1
+    },
+    {
+      "id": 3,
+      "name": "calabresa",
+      "description": "Preparado na casa.",
+      "price": 120,
+      "category_id": 4,
+      "category_ids": [
+        4
+      ],
+      "service_type": "alacarte",
+      "emoji": "🍕",
+      "tone": "red",
+      "image_url": null,
+      "active": 1
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "session_id": 4,
+      "table_number": 3,
+      "order_type": "rodizio",
+      "user_id": 11,
+      "client_name": "Pedro",
+      "status": "Pedido entregue",
+      "paid": false,
+      "total": 0,
+      "created_at": "2026-12-29T00:39:37.837Z",
+      "updated_at": "2026-12-29T00:39:47.379Z"
+    },
+    {
+      "id": 2,
+      "session_id": 4,
+      "table_number": 3,
+      "order_type": "alacarte",
+      "user_id": 11,
+      "client_name": "Pedro",
+      "status": "Pedido entregue",
+      "paid": true,
+      "total": 120,
+      "created_at": "2026-12-29T00:40:03.659Z",
+      "updated_at": "2026-12-29T00:40:08.391Z",
+      "paid_at": "2026-12-29T00:45:53.594Z"
+    },
+    {
+      "id": 3,
+      "session_id": 5,
+      "table_number": 1,
+      "order_type": "rodizio",
+      "user_id": 15,
+      "client_name": "Estela",
+      "status": "Pedido entregue",
+      "paid": false,
+      "total": 0,
+      "created_at": "2026-12-29T00:48:30.696Z",
+      "updated_at": "2026-12-29T00:48:42.844Z"
+    },
+    {
+      "id": 4,
+      "session_id": 8,
+      "table_number": 12,
+      "order_type": "rodizio",
+      "user_id": 24,
+      "client_name": "pablo",
+      "status": "Pedido entregue",
+      "paid": false,
+      "total": 0,
+      "created_at": "2026-12-29T05:51:57.845Z",
+      "updated_at": "2026-12-29T05:52:26.457Z"
+    },
+    {
+      "id": 5,
+      "session_id": 8,
+      "table_number": 12,
+      "order_type": "alacarte",
+      "user_id": 24,
+      "client_name": "pablo",
+      "status": "Pedido entregue",
+      "paid": true,
+      "total": 120,
+      "created_at": "2026-12-29T05:52:45.128Z",
+      "updated_at": "2026-12-29T05:52:56.498Z",
+      "paid_at": "2026-12-29T05:53:29.708Z"
+    }
+  ],
+  "order_items": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "product_id": 1,
+      "product_name": "frango catupiry",
+      "description": "frango",
+      "qty": 1,
+      "slices": 1,
+      "price": 0,
+      "line_total": 0
+    },
+    {
+      "id": 2,
+      "order_id": 2,
+      "product_id": 3,
+      "product_name": "calabresa",
+      "description": "Preparado na casa.",
+      "qty": 1,
+      "slices": null,
+      "price": 120,
+      "line_total": 120
+    },
+    {
+      "id": 3,
+      "order_id": 3,
+      "product_id": 2,
+      "product_name": "calabresa",
+      "description": "Preparado na casa.",
+      "qty": 1,
+      "slices": 2,
+      "price": 0,
+      "line_total": 0
+    },
+    {
+      "id": 4,
+      "order_id": 3,
+      "product_id": 1,
+      "product_name": "frango catupiry",
+      "description": "frango",
+      "qty": 1,
+      "slices": 3,
+      "price": 0,
+      "line_total": 0
+    },
+    {
+      "id": 5,
+      "order_id": 4,
+      "product_id": 1,
+      "product_name": "frango catupiry",
+      "description": "frango",
+      "qty": 1,
+      "slices": 7,
+      "price": 0,
+      "line_total": 0
+    },
+    {
+      "id": 6,
+      "order_id": 4,
+      "product_id": 2,
+      "product_name": "calabresa",
+      "description": "Preparado na casa.",
+      "qty": 1,
+      "slices": 2,
+      "price": 0,
+      "line_total": 0
+    },
+    {
+      "id": 7,
+      "order_id": 5,
+      "product_id": 3,
+      "product_name": "calabresa",
+      "description": "Preparado na casa.",
+      "qty": 1,
+      "slices": null,
+      "price": 120,
+      "line_total": 120
+    }
+  ],
+  "table_sessions": [
+    {
+      "id": 1,
+      "table_number": 1,
+      "host_user_id": 1,
+      "host_name": "pedro",
+      "members": [
+        {
+          "user_id": 1,
+          "name": "pedro",
+          "joined_at": "2026-12-28T23:43:10.373Z"
+        }
+      ],
+      "active": false,
+      "created_at": "2026-12-28T23:43:10.373Z",
+      "closed_at": "2026-12-29T00:26:57.370Z"
+    },
+    {
+      "id": 2,
+      "table_number": 1,
+      "host_user_id": 4,
+      "host_name": "pedro",
+      "members": [
+        {
+          "user_id": 4,
+          "name": "pedro",
+          "joined_at": "2026-12-29T00:27:34.710Z"
+        }
+      ],
+      "active": false,
+      "created_at": "2026-12-29T00:27:34.710Z",
+      "closed_at": "2026-12-29T00:45:57.892Z"
+    },
+    {
+      "id": 3,
+      "table_number": 2,
+      "host_user_id": 10,
+      "host_name": "Pedro",
+      "members": [
+        {
+          "user_id": 10,
+          "name": "Pedro",
+          "joined_at": "2026-12-29T00:36:47.982Z"
+        }
+      ],
+      "active": false,
+      "created_at": "2026-12-29T00:36:47.982Z",
+      "closed_at": "2026-12-29T00:45:59.689Z"
+    },
+    {
+      "id": 4,
+      "table_number": 3,
+      "host_user_id": 11,
+      "host_name": "Pedro",
+      "members": [
+        {
+          "user_id": 11,
+          "name": "Pedro",
+          "joined_at": "2026-12-29T00:39:14.355Z"
+        }
+      ],
+      "active": false,
+      "created_at": "2026-12-29T00:39:14.355Z",
+      "closed_at": "2026-12-29T00:46:01.258Z"
+    },
+    {
+      "id": 5,
+      "table_number": 1,
+      "host_user_id": 15,
+      "host_name": "Estela",
+      "members": [
+        {
+          "user_id": 15,
+          "name": "Estela",
+          "joined_at": "2026-12-29T00:47:38.140Z"
+        },
+        {
+          "user_id": 16,
+          "name": "Pedro",
+          "joined_at": "2026-12-29T00:49:15.726Z"
+        }
+      ],
+      "active": true,
+      "created_at": "2026-12-29T00:47:38.140Z"
+    },
+    {
+      "id": 6,
+      "table_number": 2,
+      "host_user_id": 19,
+      "host_name": "pedro",
+      "members": [
+        {
+          "user_id": 19,
+          "name": "pedro",
+          "joined_at": "2026-12-29T05:49:56.597Z"
+        }
+      ],
+      "active": false,
+      "created_at": "2026-12-29T05:49:56.597Z",
+      "closed_at": "2026-12-29T05:50:03.937Z"
+    },
+    {
+      "id": 7,
+      "table_number": 2,
+      "host_user_id": 21,
+      "host_name": "pedro",
+      "members": [
+        {
+          "user_id": 21,
+          "name": "pedro",
+          "joined_at": "2026-12-29T05:50:09.381Z"
+        }
+      ],
+      "active": false,
+      "created_at": "2026-12-29T05:50:09.381Z",
+      "closed_at": "2026-12-29T05:50:32.082Z"
+    },
+    {
+      "id": 8,
+      "table_number": 12,
+      "host_user_id": 24,
+      "host_name": "pablo",
+      "members": [
+        {
+          "user_id": 24,
+          "name": "pablo",
+          "joined_at": "2026-12-29T05:51:30.008Z"
+        }
+      ],
+      "active": true,
+      "created_at": "2026-12-29T05:51:30.008Z"
+    }
+  ],
+  "join_requests": [
+    {
+      "id": 1,
+      "session_id": 1,
+      "table_number": 1,
+      "requester_user_id": 2,
+      "requester_name": "pedro",
+      "status": "cancelled",
+      "created_at": "2026-12-29T00:26:41.325Z",
+      "decided_at": null,
+      "decided_by": null
+    },
+    {
+      "id": 2,
+      "session_id": 2,
+      "table_number": 1,
+      "requester_user_id": 7,
+      "requester_name": "pedro",
+      "status": "cancelled",
+      "created_at": "2026-12-29T00:30:05.359Z",
+      "decided_at": null,
+      "decided_by": null
+    },
+    {
+      "id": 3,
+      "session_id": 5,
+      "table_number": 1,
+      "requester_user_id": 16,
+      "requester_name": "Pedro",
+      "status": "approved",
+      "created_at": "2026-12-29T00:49:01.526Z",
+      "decided_at": "2026-12-29T00:49:15.726Z",
+      "decided_by": "Estela"
+    }
+  ],
+  "settings": {
+    "table_count": 12,
+    "rodizio_enabled": true,
+    "alacarte_enabled": true
+  },
+  "sequences": {
+    "users": 25,
+    "categories": 6,
+    "products": 3,
+    "orders": 5,
+    "order_items": 7,
+    "table_sessions": 8,
+    "join_requests": 3
+  }
+}
